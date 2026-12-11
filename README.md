@@ -1,11 +1,13 @@
-# A graduate student specializing in computer-vision research in Japan👋
-### Just 22 years old
-### Feel free to contact me anytime!👍
+# Daichi Nishimoto 👋
 
-<a href="https://www.linkedin.com/in/daichi-nishimoto-977a00352/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn Profile"/>
-</a>
+**Software Engineer — Backend (Go / AWS), Multi-Agent Systems & Computer Vision**  
+M.S. in Computer Science (expected Mar 2027) · Building production Go microservices, autonomous multi-agent orchestration tools, and deep-learning vision pipelines.
 
+<p>
+  <a href="https://www.linkedin.com/in/daichi-nishimoto-977a00352/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn Profile" height="36"/>
+  </a>
+</p>
 
 ![nishimoto265's GitHub stats](./assets/github-stats.svg)
 
@@ -13,45 +15,42 @@
 
 [![trophy](https://trophy.ryglcloud.net/?username=nishimoto265&theme=discord&title=Stars,Followers,Repositories)](https://github.com/ryo-ma/github-profile-trophy)
 
-# Featured Projects 🚀
-ここでは、私が特に力を入れているプロジェクトを紹介します。
+---
+
+## Featured Open-Source Projects 🚀
+
+### 🤖 [Claude-Code-Communication](https://github.com/nishimoto265/Claude-Code-Communication) ![Stars](https://img.shields.io/github/stars/nishimoto265/Claude-Code-Communication?style=flat-square) ![Forks](https://img.shields.io/github/forks/nishimoto265/Claude-Code-Communication?style=flat-square)
+Hierarchical multi-agent orchestration for Claude Code over `tmux` (`PRESIDENT → BOSS → Workers`). Built in **June 2025** — prior to official Claude Code subagents — demonstrating autonomous task delegation, parallel worker execution, and bottom-up completion reporting across CLI panes.
+- **Stack:** Bash, `tmux`, Claude Code CLI
+
+### 🔗 [Agent_Collaboration_MCP](https://github.com/nishimoto265/Agent_Collaboration_MCP) ![Stars](https://img.shields.io/github/stars/nishimoto265/Agent_Collaboration_MCP?style=flat-square)
+Self-contained Model Context Protocol (MCP) server enabling AI agents (Claude Code, Gemini) to spawn, message, monitor, and coordinate peer agents across `tmux` sessions.
+- **Stack:** Node.js, MCP, `tmux`, Playwright MCP
+
+### 🛠️ Autonomous Agent Ops & Developer Tooling
+- **[michaku](https://github.com/nishimoto265/michaku)** *(Go)* — Append-only operations ledger for autonomous agents and cron jobs with silence detection (catching missed reports, unresolved approvals, and silently stalled jobs).
+- **[meguru](https://github.com/nishimoto265/meguru)** *(Go)* — Lightweight CLI for managing continuous improvement loops of autonomous agents: validation, reporting, and drift checks against actuals.
+- **[pubkensa](https://github.com/nishimoto265/pubkensa)** *(Go)* — Pre-publish repository scanner that catches leaked secrets, local personal paths, and non-noreply git authors before going public.
+- **[etoki](https://github.com/nishimoto265/etoki)** *(JavaScript)* — Claude Code / Codex plugin that explains how systems work with hand-drawn diagrams and voice narration.
 
 ---
 
-### 🤖 [Claude-Code-Communication](https://github.com/nishimoto265/Claude-Code-Communication)
-**概要:** Claude Code CLI 同士を tmux 上で接続し、PRESIDENT→BOSS→WORKER へと指示が伝播・収束する階層型コミュニケーションをワンコマンドで体験できるデモ。
+## Selected Publication 📄
 
-**主な特徴:**
-* **Claude Code 間通信:** 役割ごとに分かれたペイン間でメッセージを自動リレーし、双方向フィードバックを可視化  
-* **ワンコマンド起動:** `setup.sh` が 5 ペイン／2 セッションの tmux 環境を即時構築  
-* **一斉ブロードキャスト:** `agent-send.sh` で複数ワーカーへ高速に同報指示  
-* **Markdown 指示書:** `instructions/*.md` にタスクを書くだけで各エージェントが自律実行
-
-**使用技術:** Bash, tmux, Claude Code CLI, Unix coreutils  
-**スター:** 408 ⭐（2025-07-11 時点）
+- **Daichi Nishimoto**, Thi Thi Zin, Masaru Aikawa, *"Behavior Estimation of Calf Groups Using RGB Cameras and Deep Learning,"* **2025 IEEE International Conference on Consumer Electronics-Taiwan (ICCE-Taiwan)**, July 2025. *(First Author)*
 
 ---
 
-# My Skill (Programming Languages, Frameworks and Tools)
-<img src="https://skillicons.dev/icons?i=python,html,css,js,typescript,firebase,react,next,github,vscode,docker,php,gcp" /> <br /><br />
+## Tech Stack 💻
 
-# AI Subscriptions
-- Claude code, Claude code action
-- ChatGPT pro
-- Gemini
-- Windsurf
-- Cursor
-- Devin
-- V0
-- Perplexity
-- GitHub Copilot
-- garileo
-- 神威
+<p>
+  <img src="https://skillicons.dev/icons?i=go,python,ts,js,aws,gcp,docker,linux,pytorch,mysql,redis,react,nextjs,git,github" alt="Tech Stack" />
+</p>
 
-# NOW TRAINING
-<img src="https://skillicons.dev/icons?i=typescript,firebase,react,github,gcp" /> <br /><br />
+- **Backend & Cloud:** Go, Python, TypeScript, AWS, GCP, Docker, Microservices, MySQL, Redis, CI/CD
+- **AI & Agentic Systems:** Multi-Agent Orchestration, Model Context Protocol (MCP), Claude Code / Codex Tooling, PyTorch, Computer Vision
 
-<br><br><br>
+<br>
 <div align="center">
     <h1>
         <img src="https://user-images.githubusercontent.com/44926913/175852850-3fb6c715-1856-41ff-8c1f-94ce3b03b458.gif">・・
@@ -61,4 +60,3 @@
         <img src="https://user-images.githubusercontent.com/44926913/175853154-5449d974-975e-44a6-ab84-a86031265e40.gif">・・・・
     </h1>
 </div>
-<br><br><br>
